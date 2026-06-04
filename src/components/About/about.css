@@ -1,0 +1,36 @@
+#About {
+    background-color: #1ABC9C;
+}
+
+.aboutContent h2 {
+    font-size: 70px !important;
+}
+
+.start {
+    position: relative;
+    width: fit-content;
+}
+
+.start::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 45px;
+    width: 120px;
+    border-radius: 5px;
+    height: 5px;
+    background-color: white;
+    transform: translateY(-50%);
+}
+
+.start::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 45px;
+    width: 120px;
+    border-radius: 5px;
+    height: 5px;
+    background-color: white;
+    transform: translateY(-50%);
+}

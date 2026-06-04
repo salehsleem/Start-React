@@ -1,0 +1,68 @@
+.headPortfolio h2 {
+    font-size: 60px !important;
+}
+
+.startP {
+    position: relative;
+    width: fit-content;
+}
+
+.startP::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 45px;
+    width: 120px;
+    border-radius: 5px;
+    height: 5px;
+    background-color: #2C3E50;
+    transform: translateY(-50%);
+}
+
+.startP::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 45px;
+    width: 120px;
+    border-radius: 5px;
+    height: 5px;
+    background-color: #2C3E50;
+    transform: translateY(-50%);
+}
+
+.contentImgPort img {
+    border-radius: 10px;
+}
+
+.layer {
+    background-color: #1abc9cb6;
+    border-radius: 10px;
+    opacity: 0;
+}
+
+.layer:hover {
+    transition: all 0.5s;
+    opacity: 1;
+}
+
+.infoImage h2 {
+    font-size: 60px !important;
+}
+
+.infoImage .startP {
+    color: #1abc9cb6;
+}
+
+.btn {
+    background-color: #1ABC9C !important;
+    color: white !important;
+}
+
+.btn:hover {
+    background-color: #158972 !important;
+}
+
+.closeIcon {
+    color: #1ABC9C;
+}

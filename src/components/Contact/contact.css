@@ -1,0 +1,75 @@
+.contentContact h2 {
+    font-size: 60px !important;
+}
+
+.startC {
+    position: relative;
+    width: fit-content;
+}
+
+.startC::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 45px;
+    width: 120px;
+    border-radius: 5px;
+    height: 5px;
+    background-color: #2C3E50;
+    transform: translateY(-50%);
+}
+
+.startC::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 45px;
+    width: 120px;
+    border-radius: 5px;
+    height: 5px;
+    background-color: #2C3E50;
+    transform: translateY(-50%);
+}
+
+input,
+textarea {
+    border: none;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.415) !important;
+    font-size: 1.5rem !important;
+}
+
+input::placeholder {
+    font-size: 2.5rem !important;
+}
+
+input:focus {
+    outline: 0;
+}
+
+textarea::placeholder {
+    font-size: 2.5rem !important;
+}
+
+textarea:focus {
+    outline: 0;
+}
+
+.buttonForm {
+    background-color: #1ABC9C;
+    border-radius: 5px;
+    padding: 5px 15px;
+    color: white;
+}
+
+.buttonForm:hover {
+    background-color: #178b74;
+    transition: all 0.3s;
+}
+
+.colorLabel {
+    color: rgb(26, 188, 156) !important;
+}
+
+i {
+    cursor: pointer;
+}

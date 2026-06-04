@@ -1,0 +1,30 @@
+.navbar {
+    background-color: #2C3E50;
+    z-index: 9999;
+    transition: all 0.3s;
+}
+
+.navbar-toggler {
+    background-color: #1ABC9C !important;
+    color: white !important;
+}
+
+.myLinks {
+    color: white;
+    transition: all 0.5s;
+}
+
+.myLinks:hover {
+    color: #1ABC9C !important;
+}
+
+.model {
+    background-color: #1ABC9C;
+    transition: all 0.3s;
+}
+
+.model:hover {
+    background-color: #1ABC9C;
+    color: white !important;
+    transition: all 0.3s !important;
+}
